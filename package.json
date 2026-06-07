@@ -1,0 +1,20 @@
+{
+  "name": "localcam",
+  "version": "1.0.0",
+  "description": "Local WebRTC video streaming — laptop webcam to phone browser",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "setup": "node bin/setup.js"
+  },
+  "keywords": ["webrtc", "streaming", "local"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "ws": "^8.18.0",
+    "dotenv": "^16.4.7"
+  }
+}
